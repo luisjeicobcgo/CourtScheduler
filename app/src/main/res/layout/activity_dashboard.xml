@@ -69,12 +69,11 @@
                     tools:ignore="HardcodedText" />
 
                 <Button
-                    android:id="@+id/btnLogout"
                     android:layout_width="100dp"
                     android:layout_height="50dp"
-                    android:backgroundTint="#263442"
                     android:text="@string/logout"
                     android:textColor="#FFFFFF"
+                    android:backgroundTint="#263442"
                     tools:ignore="HardcodedText" />
 
             </LinearLayout>
@@ -177,8 +176,7 @@
                     android:layout_height="48dp"
                     android:backgroundTint="#D66A28"
                     android:text="@string/Book"
-                    android:textColor="#212121"
-                    tools:ignore="DuplicateSpeakableTextCheck" />
+                    android:textColor="#212121" />
 
             </LinearLayout>
 
@@ -251,7 +249,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/select_date"
-                    android:textColor="#0288D1"
+                    android:textColor="#17202A"
                     android:textSize="15sp"
                     android:textStyle="bold" />
 
@@ -285,22 +283,21 @@
                         style="?android:attr/buttonBarButtonStyle"
                         android:layout_width="0dp"
                         android:layout_height="45dp"
-                        android:layout_marginEnd="5dp"
                         android:layout_weight="1"
-                        android:backgroundTint="#F47B20"
                         android:text="@string/_9_00_am"
-                        android:textColor="#311B92"
-                        tools:ignore="VisualLintButtonSize,TouchTargetSizeCheck" />
+                        android:layout_marginEnd="5dp"
+                        android:backgroundTint="#F47B20"
+                        tools:ignore="VisualLintButtonSize" />
 
                     <Button
                         style="?android:attr/buttonBarButtonStyle"
                         android:layout_width="0dp"
                         android:layout_height="45dp"
-                        android:layout_marginStart="5dp"
                         android:layout_weight="1"
-                        android:backgroundTint="#FFFFFF"
                         android:text="@string/_10_00_am"
-                        tools:ignore="VisualLintButtonSize,TouchTargetSizeCheck" />
+                        android:layout_marginStart="5dp"
+                        android:backgroundTint="#FFFFFF"
+                        tools:ignore="VisualLintButtonSize" />
 
                 </LinearLayout>
 
@@ -342,7 +339,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/court_1_indoor"
-                    android:textColor="#546E7A"
+                    android:textColor="#6B7280"
                     android:textSize="14sp" />
 
             </LinearLayout>
