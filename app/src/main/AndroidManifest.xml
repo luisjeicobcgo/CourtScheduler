@@ -23,6 +23,10 @@
         </activity>
         <activity
             android:name=".Scheduler"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Dashboard"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
